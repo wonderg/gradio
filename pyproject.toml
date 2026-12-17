@@ -94,9 +94,6 @@ include = [
   "/client/js",
 ]
 
-[tool.ty]
-environment.extra-paths = ["gradio/stubs"]
-
 [tool.ty.src]
 include = ["gradio/**/*.py", "demo/**/*.py", "test/**/*.py"]
 exclude = [
